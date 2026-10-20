@@ -1,5 +1,6 @@
 import AboutImage from "../../assets/about.jpg";
-import CV from "../../assets/cv.pdf";
+import CVProgramador from "../../assets/cv-programador.pdf";
+import CVLogistica from "../../assets/cv-logistica.pdf";
 import { HiDownload } from "react-icons/hi";
 import data from "./data";
 import Card from "../../components/Card";
@@ -33,9 +34,14 @@ const About = () => {
             Stack aplicando Angular, TypeScript y arquitecturas modulares con lazy loading y servicios reutilizables, además de principios
             SOLID y metodologías ágiles. Comprometido con la mejora continua, la calidad del software y la resolución de incidencias.
           </p>
-          <a href={CV} download className="btn primary">
-            Descargar CV <HiDownload />
-          </a>
+          <div className="about__cv-buttons">
+            <a href={CVProgramador} download="CV_Cristian_Urrea_Programador.pdf" className="btn primary">
+              CV Programador <HiDownload />
+            </a>
+            <a href={CVLogistica} download="CV_Cristian_Urrea_Logistica.pdf" className="btn primary">
+              CV Logística <HiDownload />
+            </a>
+          </div>
         </div>
       </div>
     </section>

@@ -1,6 +1,6 @@
 import { SiAdobexd, SiPython, SiTensorflow } from "react-icons/si";
 import { RiReactjsLine } from "react-icons/ri";
-import { FaServer } from "react-icons/fa";
+import { FaServer, FaTruck } from "react-icons/fa";
 import { AiFillAppstore } from "react-icons/ai";
 import { FcMultipleDevices } from "react-icons/fc";
 
@@ -46,6 +46,12 @@ const data = [
     icon: <SiTensorflow />,
     title: "Machine Learning & AI",
     desc: "Implementación de modelos de machine learning con scikit-learn, XGBoost, LightGBM y TensorFlow. Análisis y procesamiento de datos con técnicas avanzadas. Evaluación de modelos con métricas como ROC AUC, F1-score y Recall.",
+  },
+  {
+    id: 8,
+    icon: <FaTruck />,
+    title: "Logística y Transporte",
+    desc: "Formación en curso en organización del transporte y la distribución (COML0209, certificado de profesionalidad). Experiencia en sistemas de gestión empresarial (ERP), bases de datos SQL Server y elaboración de informes, con capacidad analítica para la gestión de operaciones y la resolución de incidencias. Atención al cliente y soporte a usuarios. Busco prácticas profesionales en administración logística y gestión de operaciones de transporte.",
   }
 ];
 
