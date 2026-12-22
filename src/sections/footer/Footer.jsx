@@ -26,7 +26,7 @@ const Footer = () => {
         </div>
       </div>
       <div className="footer__copyright">
-        <small>2022 Cristian Urrea &copy; Todos los derechos reservados</small>
+        <small>2026 Cristian Urrea &copy; Todos los derechos reservados</small>
       </div>
     </footer>
   );

@@ -1,6 +1,6 @@
 import { SiAdobexd, SiPython, SiTensorflow } from "react-icons/si";
 import { RiReactjsLine } from "react-icons/ri";
-import { FaServer, FaTruck } from "react-icons/fa";
+import { FaServer, FaTruck, FaWarehouse } from "react-icons/fa";
 import { AiFillAppstore } from "react-icons/ai";
 import { FcMultipleDevices } from "react-icons/fc";
 
@@ -51,8 +51,14 @@ const data = [
     id: 8,
     icon: <FaTruck />,
     title: "Logística y Transporte",
-    desc: "Formación en curso en organización del transporte y la distribución (COML0209, certificado de profesionalidad). Experiencia en sistemas de gestión empresarial (ERP), bases de datos SQL Server y elaboración de informes, con capacidad analítica para la gestión de operaciones y la resolución de incidencias. Atención al cliente y soporte a usuarios. Busco prácticas profesionales en administración logística y gestión de operaciones de transporte.",
-  }
+    desc: "Planificación de rutas, distribución capilar, gestión de flotas, control de stocks y KPI (COML0209, nivel 3, con prácticas). Manejo de Visualtrans, documentación de transporte (CMR, Incoterms, ADR, ATP) y preparación de pedidos.",
+  },
+  {
+    id: 9,
+    icon: <FaWarehouse />,
+    title: "Almacén y Carnets",
+    desc: "Carretillero (transpaleta eléctrica, apilador, recogepedidos, contrapesada y retráctil), manipulador de alimentos (APPCC y alérgenos) y permiso de conducir B.",
+  },
 ];
 
 export default data;

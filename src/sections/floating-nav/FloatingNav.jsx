@@ -9,7 +9,7 @@ const FloatingNav = () => {
       <Scrollspy
         offset={-350}
         className="scrollspy"
-        items={["header", "about", "services", "portfolio", "contact"]}
+        items={["header", "about", "services", "projects", "contact"]}
         currentClassName="active"
       >
         {data.map((item) => (

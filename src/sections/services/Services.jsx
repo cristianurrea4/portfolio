@@ -3,7 +3,7 @@ import data from "./data";
 import "./services.css";
 
 const Services = () => {
-  const newBadgeIds = [6, 7, 8]; // IDs que tendrán la etiqueta "New"
+  const newBadgeIds = [8, 9]; // IDs que tendrán la etiqueta "New"
   return (
     <section id="services">
       <h2>Mis habilidades</h2>

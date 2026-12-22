@@ -1,6 +1,7 @@
 import AboutImage from "../../assets/about.jpg";
 import CVProgramador from "../../assets/cv-programador.pdf";
 import CVLogistica from "../../assets/cv-logistica.pdf";
+import CVReparto from "../../assets/cv-reparto.pdf";
 import { HiDownload } from "react-icons/hi";
 import data from "./data";
 import Card from "../../components/Card";
@@ -27,12 +28,11 @@ const About = () => {
             ))}
           </div>
           <p>
-            Hola, mi nombre es Cristian Urrea. Soy Programador Full Stack con experiencia en desarrollo web, análisis de datos y soporte técnico. He trabajado en
-            sectores como el sociosanitario, asegurador, eventos y gestión empresarial. En GDR desarrollé soluciones web para la gestión de
-            residencias utilizando PHP (Laravel), JavaScript y SQL Server. En Melmacia apliqué modelos de machine learning para
-            predecir el churn en seguros, y en Egaraset optimicé un ERP desarrollado en Delphi. En Meetmaps participé en proyectos Full
-            Stack aplicando Angular, TypeScript y arquitecturas modulares con lazy loading y servicios reutilizables, además de principios
-            SOLID y metodologías ágiles. Comprometido con la mejora continua, la calidad del software y la resolución de incidencias.
+            Hola, soy Cristian Urrea. Tengo un perfil híbrido de logística y programación. Cuento con carnet de carretillero y de
+            manipulador de alimentos, permiso B con más de 8 años de antigüedad y formación en Organización del transporte y la
+            distribución (COML0209, nivel 3), con prácticas en planificación de rutas y costes de reparto. Además, tengo más de 5
+            años de experiencia como Desarrollador Full Stack (PHP/Laravel, JavaScript/TypeScript, Angular, SQL Server) y formación
+            en Python y Machine Learning. Actualmente desarrollo y doy soporte en GDR Gestión de Residencias.
           </p>
           <div className="about__cv-buttons">
             <a href={CVProgramador} download="CV_Cristian_Urrea_Programador.pdf" className="btn primary">
@@ -40,6 +40,9 @@ const About = () => {
             </a>
             <a href={CVLogistica} download="CV_Cristian_Urrea_Logistica.pdf" className="btn primary">
               CV Logística <HiDownload />
+            </a>
+            <a href={CVReparto} download="CV_Cristian_Urrea_Reparto.pdf" className="btn primary">
+              CV Reparto <HiDownload />
             </a>
           </div>
         </div>

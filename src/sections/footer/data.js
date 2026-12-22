@@ -5,6 +5,7 @@ export const links = [
   { id: 1, link: "#", title: "Home" },
   { id: 2, link: "#about", title: "Acerca de mí" },
   { id: 3, link: "#services", title: "Habilidades" },
+  { id: 5, link: "#projects", title: "Proyectos" },
   { id: 4, link: "#contact", title: "Contacto" },
 ];
 

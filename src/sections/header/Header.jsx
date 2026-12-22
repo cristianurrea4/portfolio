@@ -17,10 +17,11 @@ const Header = () => {
           <img src={HeaderImage} alt="Header Portait" />
         </div>
         <h3 data-aos="fade-up">Cristian Urrea</h3>
+        <h5 data-aos="fade-up">Logística y Transporte · Desarrollador Full Stack</h5>
         <p data-aos="fade-up">
           <i>
-            "Un buen desarrollador de sofware trabaja con diciplina y
-            contstancia desde el primer día"
+            "Un buen desarrollador de software trabaja con disciplina y
+            constancia desde el primer día"
           </i>
           <br />
           -Omar Bradley-
